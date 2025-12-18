@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "StudentGradeGUI", "StudentGradeGUI.vcxproj", "{AF7B36BF-5C8E-72A3-1DD9-11D41D7D449C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF7B36BF-5C8E-72A3-1DD9-11D41D7D449C}.Debug|x64.ActiveCfg = Debug|x64
+		{AF7B36BF-5C8E-72A3-1DD9-11D41D7D449C}.Debug|x64.Build.0 = Debug|x64
+		{AF7B36BF-5C8E-72A3-1DD9-11D41D7D449C}.Debug|x86.ActiveCfg = Debug|Win32
+		{AF7B36BF-5C8E-72A3-1DD9-11D41D7D449C}.Debug|x86.Build.0 = Debug|Win32
+		{AF7B36BF-5C8E-72A3-1DD9-11D41D7D449C}.Release|x64.ActiveCfg = Release|x64
+		{AF7B36BF-5C8E-72A3-1DD9-11D41D7D449C}.Release|x64.Build.0 = Release|x64
+		{AF7B36BF-5C8E-72A3-1DD9-11D41D7D449C}.Release|x86.ActiveCfg = Release|Win32
+		{AF7B36BF-5C8E-72A3-1DD9-11D41D7D449C}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B66B31CC-AAAF-43C4-BBC0-91840F1C6998}
+	EndGlobalSection
+EndGlobal
